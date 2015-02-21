@@ -17,4 +17,6 @@ Welcome to the cyber-dojo wiki!
 9. `mkdir -p /var/www/cyber-dojo`
 9. do http://blog.cyber-dojo.org/2014/09/setting-up-your-own-cyber-dojo-server.html
 10. `sudo docker pull cyberdojo/scala-2.9.2_scalatest` #part of the above
+11. do https://www.phusionpassenger.com/documentation/Users%20guide%20Apache.html#_deploying_a_rack_based_ruby_application
 12. `sudo ./script/rails server -p 80`
+13. Add `[user]` gitconfig section to `/etc/gitconfig` otherwise commits do not work for the www-data user who is running passenger.
